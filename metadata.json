@@ -1,0 +1,8 @@
+
+{
+  "name": "FocusHub / Ramadan Focus",
+  "description": "A progress-driven productivity hub featuring a Pomodoro timer, streak tracking, and specialized Ramadan mode for spiritual and mental focus.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

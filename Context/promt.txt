@@ -1,0 +1,102 @@
+You are a senior product designer and full-stack React engineer.
+
+I want to build a web app called “FocusHub / Ramadan Focus”.
+
+IMPORTANT CONTEXT:
+- This is a real productivity web app.
+- Instagram Reels are ONLY for documenting the build and marketing the project.
+- Reels are NOT a feature of the website itself.
+
+The app combines:
+- Pomodoro timer (focus / short break / long break) with start / pause / reset / skip
+- A strong Progress system:
+  - Session progress ring (live progress)
+  - Daily progress toward a goal
+  - Streak (consistency across days)
+- Modes:
+  - Ramadan Mode
+  - Normal Mode
+  Each mode has different durations, UI theme, and motivational messages.
+- A simple Notes panel (quick notes during or after a session)
+- A Reminder / Alarm system:
+  - Time-based or after-X-minutes reminders
+  - Visual notification + optional sound
+- Optional later (NOT in MVP):
+  - AI assistant panel
+
+Main product goal:
+Help users stay focused and motivated by VISUALIZING their progress clearly and simply.
+This is NOT just a timer — it is a progress-driven focus hub.
+
+Please deliver:
+
+1) Product concept:
+   - Target users
+   - Core value proposition
+   - Main use cases
+   - Main screens
+
+2) UX/UI layout proposal:
+   - App layout (sidebar + main content panels)
+   - Dashboard design focused on progress visualization
+   - What appears on each screen:
+     - Timer
+     - Progress / Stats
+     - Notes
+     - Reminders
+     - Settings
+   - Visual style ideas:
+     - Minimal, modern
+     - Dark / Light themes
+     - Ramadan visual theme option
+
+3) MVP scope (Version 1):
+   - MUST-HAVE features
+   - NICE-TO-HAVE features
+   - Explicitly exclude AI from MVP
+
+4) Data model & persistence:
+   - What should be stored in localStorage
+   - Daily stats structure
+   - Streak logic
+   - Notes structure
+   - Reminder data
+   - Provide example JSON objects
+
+5) React architecture:
+   - Component tree
+   - State management strategy (Context + custom hooks)
+   - Custom hooks design:
+     - usePomodoroTimer
+     - useProgressStats
+     - useReminders
+     - useLocalStorage
+
+6) Development missions plan:
+   - Break the MVP into 8–12 small missions
+   - Each mission should be doable in 1–3 hours
+   - Each mission must have clear acceptance criteria
+
+7) Content (Reels) plan — FOR MARKETING ONLY:
+   - 6–8 Instagram Reels ideas
+   - Each reel:
+     - Title
+     - Feature shown
+     - What to demonstrate visually in 8–12 seconds
+   - Order reels to follow the development missions
+
+8) Edge cases & reliability:
+   - Tab switching
+   - Page refresh
+   - Timer drift
+   - Timer reaching zero
+   - Day change at midnight
+   - Streak reset rules
+   - Reminder triggering while app is open
+
+9) Tech stack recommendations:
+   - Libraries for UI, animations, and notifications
+   - Tailwind / CSS / Framer Motion
+   - React with JavaScript or TypeScript (recommend the best option)
+
+Use modern React best practices and focus on clarity, scalability, and simplicity.
